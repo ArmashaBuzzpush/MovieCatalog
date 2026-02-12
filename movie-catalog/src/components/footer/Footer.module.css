@@ -1,0 +1,19 @@
+.footer {
+    background-color: black;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-evenly;
+    color: gray;
+    border: 1px solid gray;
+}
+
+.linksContainer {
+    display: flex;
+    gap: 10px;
+}
+
+.linksContainer a {
+    text-decoration: none;
+    color: gray;
+}
